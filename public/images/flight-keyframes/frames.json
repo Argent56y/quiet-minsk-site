@@ -1,0 +1,278 @@
+[
+  {
+    "file": "zoom-4800km.jpg",
+    "center": [
+      27.64584,
+      53.93142
+    ],
+    "ground_width_km_at_center": 4800,
+    "projection": "EPSG:3857",
+    "bbox": [
+      -998890.2627829746,
+      4864197.506413188,
+      7153931.925487602,
+      9450159.987315387
+    ],
+    "width": 3840,
+    "height": 2160,
+    "url": "https://tiles.maps.eox.at/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=s2cloudless-2024_3857&STYLES=&SRS=EPSG%3A3857&BBOX=-998890.26278%2C4864197.50641%2C7153931.92549%2C9450159.98732&WIDTH=3840&HEIGHT=2160&FORMAT=image%2Fjpeg",
+    "optimized_file": "optimized/zoom-4800km.webp",
+    "optimized_width": 2048,
+    "optimized_height": 1152,
+    "detail_file": "optimized/zoom-4800km-retina.webp",
+    "detail_width": 3072,
+    "detail_height": 1728
+  },
+  {
+    "file": "zoom-2400km.jpg",
+    "center": [
+      27.64584,
+      53.93142
+    ],
+    "ground_width_km_at_center": 2400,
+    "projection": "EPSG:3857",
+    "bbox": [
+      1039315.2842846697,
+      6010688.1266387375,
+      5115726.378419958,
+      8303669.367089837
+    ],
+    "width": 3840,
+    "height": 2160,
+    "url": "https://tiles.maps.eox.at/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=s2cloudless-2024_3857&STYLES=&SRS=EPSG%3A3857&BBOX=1039315.28428%2C6010688.12664%2C5115726.37842%2C8303669.36709&WIDTH=3840&HEIGHT=2160&FORMAT=image%2Fjpeg",
+    "optimized_file": "optimized/zoom-2400km.webp",
+    "optimized_width": 2048,
+    "optimized_height": 1152,
+    "detail_file": "optimized/zoom-2400km-retina.webp",
+    "detail_width": 3072,
+    "detail_height": 1728
+  },
+  {
+    "file": "01-region.jpg",
+    "center": [
+      27.64584,
+      53.93142
+    ],
+    "ground_width_km_at_center": 1200,
+    "projection": "EPSG:3857",
+    "bbox": [
+      2058418.057818492,
+      6583933.436751512,
+      4096623.604886136,
+      7730424.0569770625
+    ],
+    "width": 3840,
+    "height": 2160,
+    "url": "https://tiles.maps.eox.at/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=s2cloudless-2024_3857&STYLES=&SRS=EPSG%3A3857&BBOX=2058418.05782%2C6583933.43675%2C4096623.60489%2C7730424.05698&WIDTH=3840&HEIGHT=2160&FORMAT=image%2Fjpeg",
+    "optimized_file": "optimized/01-region.webp",
+    "optimized_width": 2048,
+    "optimized_height": 1152,
+    "detail_file": "optimized/01-region-retina.webp",
+    "detail_width": 3072,
+    "detail_height": 1728
+  },
+  {
+    "file": "02-belarus.jpg",
+    "center": [
+      27.64584,
+      53.93142
+    ],
+    "ground_width_km_at_center": 400,
+    "projection": "EPSG:3857",
+    "bbox": [
+      2737819.90684104,
+      6966096.976826696,
+      3417221.755863588,
+      7348260.516901879
+    ],
+    "width": 3840,
+    "height": 2160,
+    "url": "https://tiles.maps.eox.at/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=s2cloudless-2024_3857&STYLES=&SRS=EPSG%3A3857&BBOX=2737819.90684%2C6966096.97683%2C3417221.75586%2C7348260.51690&WIDTH=3840&HEIGHT=2160&FORMAT=image%2Fjpeg",
+    "optimized_file": "optimized/02-belarus.webp",
+    "optimized_width": 2048,
+    "optimized_height": 1152,
+    "detail_file": "optimized/02-belarus-retina.webp",
+    "detail_width": 3072,
+    "detail_height": 1728
+  },
+  {
+    "file": "zoom-200km.jpg",
+    "center": [
+      27.64584,
+      53.93142
+    ],
+    "ground_width_km_at_center": 200,
+    "projection": "EPSG:3857",
+    "bbox": [
+      2907670.369096677,
+      7061637.861845491,
+      3247371.293607951,
+      7252719.631883083
+    ],
+    "width": 3840,
+    "height": 2160,
+    "url": "https://tiles.maps.eox.at/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=s2cloudless-2024_3857&STYLES=&SRS=EPSG%3A3857&BBOX=2907670.36910%2C7061637.86185%2C3247371.29361%2C7252719.63188&WIDTH=3840&HEIGHT=2160&FORMAT=image%2Fjpeg",
+    "optimized_file": "optimized/zoom-200km.webp",
+    "optimized_width": 2048,
+    "optimized_height": 1152,
+    "detail_file": "optimized/zoom-200km-retina.webp",
+    "detail_width": 3072,
+    "detail_height": 1728
+  },
+  {
+    "file": "zoom-100km.jpg",
+    "center": [
+      27.64584,
+      53.93142
+    ],
+    "ground_width_km_at_center": 100,
+    "projection": "EPSG:3857",
+    "bbox": [
+      2992595.6002244954,
+      7109408.304354889,
+      3162446.0624801326,
+      7204949.189373685
+    ],
+    "width": 3840,
+    "height": 2160,
+    "url": "https://tiles.maps.eox.at/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=s2cloudless-2024_3857&STYLES=&SRS=EPSG%3A3857&BBOX=2992595.60022%2C7109408.30435%2C3162446.06248%2C7204949.18937&WIDTH=3840&HEIGHT=2160&FORMAT=image%2Fjpeg",
+    "optimized_file": "optimized/zoom-100km.webp",
+    "optimized_width": 2048,
+    "optimized_height": 1152,
+    "detail_file": "optimized/zoom-100km-retina.webp",
+    "detail_width": 3072,
+    "detail_height": 1728
+  },
+  {
+    "file": "zoom-50km.jpg",
+    "center": [
+      27.64584,
+      53.93142
+    ],
+    "ground_width_km_at_center": 50,
+    "projection": "EPSG:3857",
+    "bbox": [
+      3035058.215788405,
+      7133293.525609588,
+      3119983.446916223,
+      7181063.968118986
+    ],
+    "width": 3840,
+    "height": 2160,
+    "url": "https://tiles.maps.eox.at/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=s2cloudless-2024_3857&STYLES=&SRS=EPSG%3A3857&BBOX=3035058.21579%2C7133293.52561%2C3119983.44692%2C7181063.96812&WIDTH=3840&HEIGHT=2160&FORMAT=image%2Fjpeg",
+    "optimized_file": "optimized/zoom-50km.webp",
+    "optimized_width": 2048,
+    "optimized_height": 1152,
+    "detail_file": "optimized/zoom-50km-retina.webp",
+    "detail_width": 3072,
+    "detail_height": 1728
+  },
+  {
+    "file": "03-minsk.jpg",
+    "center": [
+      27.64584,
+      53.93142
+    ],
+    "ground_width_km_at_center": 25,
+    "projection": "EPSG:3857",
+    "bbox": [
+      3056289.523570359,
+      7145236.136236938,
+      3098752.1391342687,
+      7169121.357491637
+    ],
+    "width": 3840,
+    "height": 2160,
+    "url": "https://tiles.maps.eox.at/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=s2cloudless-2024_3857&STYLES=&SRS=EPSG%3A3857&BBOX=3056289.52357%2C7145236.13624%2C3098752.13913%2C7169121.35749&WIDTH=3840&HEIGHT=2160&FORMAT=image%2Fjpeg",
+    "optimized_file": "optimized/03-minsk.webp",
+    "optimized_width": 2048,
+    "optimized_height": 1152,
+    "detail_file": "optimized/03-minsk-retina.webp",
+    "detail_width": 3072,
+    "detail_height": 1728
+  },
+  {
+    "file": "zoom-12.5km.jpg",
+    "center": [
+      27.64584,
+      53.93142
+    ],
+    "ground_width_km_at_center": 12.5,
+    "projection": "EPSG:3857",
+    "bbox": [
+      3066905.177461337,
+      7151207.441550612,
+      3088136.485243291,
+      7163150.052177962
+    ],
+    "width": 3840,
+    "height": 2160,
+    "url": "https://tiles.maps.eox.at/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=s2cloudless-2024_3857&STYLES=&SRS=EPSG%3A3857&BBOX=3066905.17746%2C7151207.44155%2C3088136.48524%2C7163150.05218&WIDTH=3840&HEIGHT=2160&FORMAT=image%2Fjpeg",
+    "optimized_file": "optimized/zoom-12.5km.webp",
+    "optimized_width": 1280,
+    "optimized_height": 720
+  },
+  {
+    "file": "zoom-6.25km.jpg",
+    "center": [
+      27.64584,
+      53.93142
+    ],
+    "ground_width_km_at_center": 6.25,
+    "projection": "EPSG:3857",
+    "bbox": [
+      3072213.004406825,
+      7154193.09420745,
+      3082828.658297803,
+      7160164.399521125
+    ],
+    "width": 3840,
+    "height": 2160,
+    "url": "https://tiles.maps.eox.at/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=s2cloudless-2024_3857&STYLES=&SRS=EPSG%3A3857&BBOX=3072213.00441%2C7154193.09421%2C3082828.65830%2C7160164.39952&WIDTH=3840&HEIGHT=2160&FORMAT=image%2Fjpeg",
+    "optimized_file": "optimized/zoom-6.25km.webp",
+    "optimized_width": 1280,
+    "optimized_height": 720
+  },
+  {
+    "file": "zoom-3.125km.jpg",
+    "center": [
+      27.64584,
+      53.93142
+    ],
+    "ground_width_km_at_center": 3.125,
+    "projection": "EPSG:3857",
+    "bbox": [
+      3074866.91787957,
+      7155685.920535868,
+      3080174.744825058,
+      7158671.573192706
+    ],
+    "width": 3840,
+    "height": 2160,
+    "url": "https://tiles.maps.eox.at/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=s2cloudless-2024_3857&STYLES=&SRS=EPSG%3A3857&BBOX=3074866.91788%2C7155685.92054%2C3080174.74483%2C7158671.57319&WIDTH=3840&HEIGHT=2160&FORMAT=image%2Fjpeg",
+    "optimized_file": "optimized/zoom-3.125km.webp",
+    "optimized_width": 1280,
+    "optimized_height": 720
+  },
+  {
+    "file": "04-library-neighborhood.jpg",
+    "center": [
+      27.64584,
+      53.93142
+    ],
+    "ground_width_km_at_center": 2,
+    "projection": "EPSG:3857",
+    "bbox": [
+      3075822.3267297577,
+      7156223.338014099,
+      3079219.3359748702,
+      7158134.155714476
+    ],
+    "width": 3840,
+    "height": 2160,
+    "url": "https://tiles.maps.eox.at/wms?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=s2cloudless-2024_3857&STYLES=&SRS=EPSG%3A3857&BBOX=3075822.32673%2C7156223.33801%2C3079219.33597%2C7158134.15571&WIDTH=3840&HEIGHT=2160&FORMAT=image%2Fjpeg",
+    "optimized_file": "optimized/04-library-neighborhood.webp",
+    "optimized_width": 1280,
+    "optimized_height": 720
+  }
+]
